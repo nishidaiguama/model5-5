@@ -1,0 +1,35 @@
+{
+    "model_name": "实验三",
+    "evaluation_time": "2026-05-16 14:15:37",
+    "per_class_metrics": {
+        "Plane (飞机)": {
+            "accuracy_percent": 90.9,
+            "correct_samples": 909,
+            "total_samples": 1000
+        },
+        "Car (汽车)": {
+            "accuracy_percent": 95.5,
+            "correct_samples": 955,
+            "total_samples": 1000
+        },
+        "Bird (鸟)": {
+            "accuracy_percent": 81.9,
+            "correct_samples": 819,
+            "total_samples": 1000
+        },
+        "Cat (猫)": {
+            "accuracy_percent": 86.1,
+            "correct_samples": 861,
+            "total_samples": 1000
+        }
+    },
+    "hardware_efficiency": {
+        "total_params_M": 29.7807,
+        "frozen_params_M": 25.3084,
+        "frozen_ratio_percent": 84.98,
+        "trainable_params_M": 4.4723,
+        "latency_ms_per_image": 14.363,
+        "device": "GPU"
+    },
+    "overall_accuracy_percent": 88.6
+}

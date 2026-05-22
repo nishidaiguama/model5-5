@@ -1,0 +1,38 @@
+{
+    "model_name": "VGG16_VGG13_Lego_Final",
+    "evaluation_time": "2026-05-16 16:18:46",
+    "per_class_metrics": {
+        "Plane (飞机)": {
+            "accuracy_percent": 91.3,
+            "correct_samples": 913,
+            "total_samples": 1000
+        },
+        "Car (汽车)": {
+            "accuracy_percent": 96.5,
+            "correct_samples": 965,
+            "total_samples": 1000
+        },
+        "Bird (鸟)": {
+            "accuracy_percent": 86.1,
+            "correct_samples": 861,
+            "total_samples": 1000
+        },
+        "Cat (猫)": {
+            "accuracy_percent": 91.1,
+            "correct_samples": 911,
+            "total_samples": 1000
+        }
+    },
+    "hardware_efficiency": {
+        "params_original_vgg16_M": 33.6467,
+        "params_original_vgg13_M": 28.3344,
+        "params_original_total_M": 61.9811,
+        "params_lego_total_M": 27.5618,
+        "params_lego_frozen_M": 25.684,
+        "params_lego_trainable_M": 1.8778,
+        "compression_rate_percent": 55.53,
+        "latency_ms_per_image": 27.01,
+        "device": "GPU"
+    },
+    "overall_accuracy_percent": 91.25
+}

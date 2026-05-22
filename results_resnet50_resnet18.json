@@ -1,0 +1,39 @@
+{
+    "model_name": "ResNet50_ResNet18_Lego_Final",
+    "evaluation_time": "2026-05-22 10:06:24",
+    "per_class_metrics": {
+        "Plane (飞机)": {
+            "accuracy_percent": 87.4,
+            "correct_samples": 874,
+            "total_samples": 1000
+        },
+        "Car (汽车)": {
+            "accuracy_percent": 92.5,
+            "correct_samples": 925,
+            "total_samples": 1000
+        },
+        "Bird (鸟)": {
+            "accuracy_percent": 79.6,
+            "correct_samples": 796,
+            "total_samples": 1000
+        },
+        "Cat (猫)": {
+            "accuracy_percent": 84.9,
+            "correct_samples": 849,
+            "total_samples": 1000
+        }
+    },
+    "hardware_efficiency": {
+        "params_original_resnet50_M": 23.5208,
+        "params_original_resnet18_M": 11.174,
+        "params_original_total_M": 34.6948,
+        "params_lego_total_M": 37.724,
+        "params_lego_frozen_M": 34.6655,
+        "params_lego_trainable_M": 3.0585,
+        "frozen_ratio_percent": 91.89,
+        "compression_rate_percent": -8.73,
+        "latency_ms_per_image": 29.926,
+        "device": "GPU"
+    },
+    "overall_accuracy_percent": 86.1
+}
